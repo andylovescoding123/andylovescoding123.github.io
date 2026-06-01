@@ -1,0 +1,11 @@
+Road User,Sex,Hospitalisations
+Car driver,Female,64176
+Car driver,Male,68678
+Car passenger,Female,30624
+Car passenger,Male,20500
+Motorcyclist,Female,9367
+Motorcyclist,Male,81490
+Pedal cyclist,Female,15735
+Pedal cyclist,Male,58085
+Pedestrian,Female,11924
+Pedestrian,Male,15664

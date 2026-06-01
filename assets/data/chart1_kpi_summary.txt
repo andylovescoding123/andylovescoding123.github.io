@@ -1,0 +1,4 @@
+KPI,Value
+Total Cases (Hospitalisations),402050
+Total Died Cases,2026
+Avg Length of Stay (Days),4.9

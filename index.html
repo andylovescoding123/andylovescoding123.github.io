@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2019 Traffic Hospitalization in Australia Dashboard</title>
+    <!-- Include basic styling -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <!-- Include D3.js library for data visualization -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>2019 Traffic Hospitalization in Australia Dashboard</h1>
+    </header>
+
+    <main id="dashboard-container">
+        <section class="filter-container" aria-label="Dashboard filters">
+            <div class="filter-field">
+                <label for="sex-filter">Sex:</label>
+                <select id="sex-filter" name="sex-filter" aria-label="Select sex filter">
+                    <option value="All">All</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                </select>
+            </div>
+            <div class="filter-field">
+                <label for="age-group-filter">Age group:</label>
+                <select id="age-group-filter" name="age-group-filter" aria-label="Select age group filter">
+                    <option value="All">All</option>
+                    <option value="17-25">17-25</option>
+                    <option value="26-39">26-39</option>
+                    <option value="40-64">40-64</option>
+                    <option value="65-74">65-74</option>
+                    <option value="75+">75+</option>
+                </select>
+            </div>
+            <div class="filter-field">
+                <label for="road-user-filter">Road user:</label>
+                <select id="road-user-filter" name="road-user-filter" aria-label="Select road user filter">
+                    <option value="All">All</option>
+                    <option value="Car passenger">Car passenger</option>
+                    <option value="Car driver">Car driver</option>
+                    <option value="Pedal cyclist">Pedal cyclist</option>
+                    <option value="Pedestrian">Pedestrian</option>
+                    <option value="Motorcyclist">Motorcyclist</option>
+                    <option value="Bus occupant">Bus occupant</option>
+                </select>
+            </div>
+            <button id="reset-filter" type="button">Reset filters</button>
+        </section>
+        <div class="top-row">
+            <!-- KPI cards (populated from data file) -->
+            <section class="kpi-container" aria-label="Key performance indicators">
+                <div class="kpi-cards" id="kpi-cards" role="list">
+                    <!-- Cards will be inserted here by assets/js/kpi.js -->
+                </div>
+            </section>
+            <!-- Visualization components will be added here later -->
+            <div id="panel-trend-line"></div>
+        </div>
+        <div class="bottom-charts-row">
+            <div id="panel-admissions-bar"></div>
+            <div id="panel-top5-road-users"></div>
+        </div>
+        <p id="data-status">Loading data...</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Andy Truong and Dang Nguyen - Data Visualization Design Project</p>
+    </footer>
+
+    <!-- Main application logic -->
+    <script src="assets/js/filter.js"></script>
+    <script src="assets/js/kpi.js"></script>
+    <script src="assets/js/monthly-trend-chart.js"></script>
+    <script src="assets/js/admissions-by-age-gender-chart.js"></script>
+    <script src="assets/js/top5-road-users-chart.js"></script>
+
+</body>
+</html>

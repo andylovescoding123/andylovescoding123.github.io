@@ -1,0 +1,15 @@
+Age Group,Sex,Hospitalisations
+0-7,Female,3224
+0-7,Male,4698
+8-16,Female,7820
+8-16,Male,19432
+17-25,Female,29298
+17-25,Male,56434
+26-39,Female,31372
+26-39,Male,64971
+40-64,Female,44129
+40-64,Male,87886
+65-74,Female,12213
+65-74,Male,15498
+75+,Female,12572
+75+,Male,12490
